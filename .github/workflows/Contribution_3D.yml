@@ -137,13 +137,13 @@ jobs:
                   "group": "developer",
               },
 
-              # Existing character sticker — fixed at the upper-right.
-              # {
-              #     "file": "Among_Us.png",
-              #     "x": 1075, "y": 20,
-              #     "width": 175, "height": 175,
-              #     "group": "characters",
-              # },
+              Existing character sticker — fixed at the upper-right.
+              {
+                  "file": "Among_Us.png",
+                  "x": 1075, "y": 20,
+                  "width": 175, "height": 175,
+                  "group": "characters",
+              },
 
               # Group 1: developer / coding — aligned second row.
               {
@@ -158,18 +158,18 @@ jobs:
                   "width": 125, "height": 45,
                   "group": "developer",
               },
-              # {
-              #     "file": "hacker_cat_sticker.png",
-              #     "x": 545, "y": 150,
-              #     "width": 85, "height": 85,
-              #     "group": "developer",
-              # # },
-              # {
-              #     "file": "you_are_the_css_to_my_html_sticker.png",
-              #     "x": 640, "y": 135,
-              #     "width": 135, "height": 85,
-              #     "group": "developer",
+              {
+                  "file": "hacker_cat_sticker.png",
+                  "x": 545, "y": 150,
+                  "width": 85, "height": 85,
+                  "group": "developer",
               # },
+              {
+                  "file": "you_are_the_css_to_my_html_sticker.png",
+                  "x": 640, "y": 135,
+                  "width": 135, "height": 85,
+                  "group": "developer",
+              },
 
               # Group 2: mindset / ambition — central empty area.
               {
@@ -178,12 +178,12 @@ jobs:
                   "width": 145, "height": 130,
                   "group": "mindset",
               },
-              # {
-              #     "file": "Master Yourself Chess Sticker.png",
-              #     "x": 700, "y": 225,
-              #     "width": 90, "height": 105,
-              #     "group": "mindset",
-              # },
+              {
+                  "file": "Master Yourself Chess Sticker.png",
+                  "x": 1100, "y": 225,
+                  "width": 150, "height": 170,
+                  "group": "mindset",
+              },
               {
                   "file": "great_power_responsibility_spider.png",
                   "x": 260, "y": 5,
