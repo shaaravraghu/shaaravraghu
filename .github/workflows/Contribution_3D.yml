@@ -40,8 +40,8 @@ jobs:
             "DP.png"
             "Dino_Claude_Crab.png"
             "Eat_Sleep_Code_Repeat.png"
-            "Error_404.jpeg"
-            "Think_OutSide_The_Box.jpeg"
+            "Error_404.png"
+            "Think_OutSide_The_Box.png"
           )
 
           for IMAGE in "${IMAGES[@]}"; do
@@ -179,7 +179,7 @@ jobs:
               },
 
               {
-                  "file": "Error_404.jpeg",
+                  "file": "Error_404.png",
                   "x": 475,
                   "y": 10,
                   "width": 150,
@@ -187,7 +187,7 @@ jobs:
               },
 
               {
-                  "file": "Think_OutSide_The_Box.jpeg",
+                  "file": "Think_OutSide_The_Box.png",
                   "x": 625,
                   "y": 10,
                   "width": 150,
@@ -216,7 +216,7 @@ jobs:
               MIME_TYPES = {
                   ".png": "image/png",
                   ".jpg": "image/jpeg",
-                  ".jpeg": "image/jpeg",
+                  ".png": "image/jpeg",
               }
 
               if extension not in MIME_TYPES:
