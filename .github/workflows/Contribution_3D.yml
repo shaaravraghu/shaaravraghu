@@ -160,13 +160,13 @@ jobs:
               },
               {
                   "file": "hacker_cat_sticker.png",
-                  "x": 685, "y": 5,
+                  "x": 665, "y": 5,
                   "width": 85, "height": 85,
                   "group": "developer",
               },
               {
                   "file": "you_are_the_css_to_my_html_sticker.png",
-                  "x": 900, "y": 45,
+                  "x": 925, "y": 25,
                   "width": 115, "height": 65,
                   "group": "developer",
               },
@@ -180,7 +180,7 @@ jobs:
               },
               {
                   "file": "Master Yourself Chess Sticker.png",
-                  "x": 1100, "y": 250,
+                  "x": 1100, "y": 275,
                   "width": 150, "height": 170,
                   "group": "mindset",
               },
