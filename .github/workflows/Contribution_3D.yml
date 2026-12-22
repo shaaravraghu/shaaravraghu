@@ -39,7 +39,7 @@ jobs:
             "CEO.png"
             "DP.png"
             "Dino_Claude_Crab.png"
-            "Eat_Sleep_Code_Repeat.jpeg"
+            "Eat_Sleep_Code_Repeat.png"
             "Error_404.jpeg"
             "Think_OutSide_The_Box.jpeg"
           )
@@ -155,7 +155,7 @@ jobs:
               },
 
               {
-                  "file": "Dino_Claude_Crab.jpeg",
+                  "file": "Dino_Claude_Crab.png",
                   "x": 600,
                   "y": 680,
                   "width": 175,
@@ -171,7 +171,7 @@ jobs:
               # },
 
               {
-                  "file": "Eat_Sleep_Code_Repeat.jpeg",
+                  "file": "Eat_Sleep_Code_Repeat.png",
                   "x": 325,
                   "y": 10,
                   "width": 150,
