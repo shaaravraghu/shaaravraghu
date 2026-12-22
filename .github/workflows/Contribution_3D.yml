@@ -37,9 +37,8 @@ jobs:
           IMAGES=(
             "Among_Us.png"
             "CEO.png"
-            "Claude_Crab.jpeg"
             "DP.png"
-            "Dino.png"
+            "Dino_Claude_Crab.png"
             "Eat_Sleep_Code_Repeat.jpeg"
             "Error_404.jpeg"
             "Think_OutSide_The_Box.jpeg"
@@ -156,20 +155,20 @@ jobs:
               },
 
               {
-                  "file": "Claude_Crab.jpeg",
+                  "file": "Dino_Claude_Crab.jpeg",
                   "x": 600,
                   "y": 680,
                   "width": 175,
                   "height": 175,
               },
 
-              {
-                  "file": "Dino.png",
-                  "x": 410,
-                  "y": 660,
-                  "width": 175,
-                  "height": 175,
-              },
+              # {
+              #     "file": "Dino.png",
+              #     "x": 410,
+              #     "y": 660,
+              #     "width": 175,
+              #     "height": 175,
+              # },
 
               {
                   "file": "Eat_Sleep_Code_Repeat.jpeg",
