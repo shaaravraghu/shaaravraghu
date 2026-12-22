@@ -112,7 +112,7 @@ jobs:
               },
               {
                   "file": "Dino_Claude_Crab.png",
-                  "x": 700, "y": 650,
+                  "x": 700, "y": 670,
                   "width": 175, "height": 175,
                   "group": "characters",
               },
@@ -138,12 +138,12 @@ jobs:
               },
 
               # Existing character sticker — fixed at the upper-right.
-              {
-                  "file": "Among_Us.png",
-                  "x": 1075, "y": 20,
-                  "width": 175, "height": 175,
-                  "group": "characters",
-              },
+              # {
+              #     "file": "Among_Us.png",
+              #     "x": 1075, "y": 20,
+              #     "width": 175, "height": 175,
+              #     "group": "characters",
+              # },
 
               # Group 1: developer / coding — aligned second row.
               {
@@ -158,18 +158,18 @@ jobs:
                   "width": 125, "height": 45,
                   "group": "developer",
               },
-              {
-                  "file": "hacker_cat_sticker.png",
-                  "x": 545, "y": 150,
-                  "width": 85, "height": 85,
-                  "group": "developer",
-              },
-              {
-                  "file": "you_are_the_css_to_my_html_sticker.png",
-                  "x": 640, "y": 135,
-                  "width": 135, "height": 85,
-                  "group": "developer",
-              },
+              # {
+              #     "file": "hacker_cat_sticker.png",
+              #     "x": 545, "y": 150,
+              #     "width": 85, "height": 85,
+              #     "group": "developer",
+              # # },
+              # {
+              #     "file": "you_are_the_css_to_my_html_sticker.png",
+              #     "x": 640, "y": 135,
+              #     "width": 135, "height": 85,
+              #     "group": "developer",
+              # },
 
               # Group 2: mindset / ambition — central empty area.
               {
@@ -178,12 +178,12 @@ jobs:
                   "width": 145, "height": 130,
                   "group": "mindset",
               },
-              {
-                  "file": "Master Yourself Chess Sticker.png",
-                  "x": 700, "y": 225,
-                  "width": 90, "height": 105,
-                  "group": "mindset",
-              },
+              # {
+              #     "file": "Master Yourself Chess Sticker.png",
+              #     "x": 700, "y": 225,
+              #     "width": 90, "height": 105,
+              #     "group": "mindset",
+              # },
               {
                   "file": "great_power_responsibility_spider.png",
                   "x": 260, "y": 5,
@@ -208,7 +208,7 @@ jobs:
               },
               {
                   "file": "success_cycle.png",
-                  "x": 380, "y": 625,
+                  "x": 380, "y": 600,
                   "width": 140, "height": 125,
                   "group": "motivation",
               },
@@ -241,8 +241,8 @@ jobs:
               },
               {
                   "file": "a_clean_sticker_style_vector_illustration_of_the_s.png",
-                  "x": 1150, "y": 700,
-                  "width": 90, "height": 125,
+                  "x": 1190, "y": 720,
+                  "width": 80, "height": 125,
                   "group": "motivation",
               },
           ]
