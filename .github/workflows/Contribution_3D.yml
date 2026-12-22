@@ -101,7 +101,7 @@ jobs:
               {
                   "file": "Eat_Sleep_Code_Repeat.png",
                   "x": 550, "y": 700,
-                  "width": 220, "height": 160,
+                  "width": 200, "height": 140,
                   "group": "developer",
               },
               {
