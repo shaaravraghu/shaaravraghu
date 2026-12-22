@@ -106,7 +106,7 @@ jobs:
               },
               {
                   "file": "Error_404.png",
-                  "x": 405, "y": 775,
+                  "x": 405, "y": 755,
                   "width": 90, "height": 90,
                   "group": "developer",
               },
