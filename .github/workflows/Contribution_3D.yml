@@ -106,7 +106,7 @@ jobs:
               },
               {
                   "file": "Error_404.png",
-                  "x": 285, "y": 0,
+                  "x": 405, "y": 700,
                   "width": 120, "height": 130,
                   "group": "developer",
               },
@@ -174,7 +174,7 @@ jobs:
               # Group 2: mindset / ambition — central empty area.
               {
                   "file": "paper_plane_shadow.png",
-                  "x": 10, "y": 265,
+                  "x": 3, "y": 265,
                   "width": 145, "height": 130,
                   "group": "mindset",
               },
@@ -192,7 +192,7 @@ jobs:
               },
               {
                   "file": "if_not_now_when.png",
-                  "x": 5, "y": 55,
+                  "x": 5, "y": 45,
                   "width": 135, "height": 135,
                   "group": "mindset",
               },
