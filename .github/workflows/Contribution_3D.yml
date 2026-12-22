@@ -106,7 +106,7 @@ jobs:
               },
               {
                   "file": "Error_404.png",
-                  "x": 405, "y": 725,
+                  "x": 405, "y": 775,
                   "width": 90, "height": 90,
                   "group": "developer",
               },
@@ -160,7 +160,7 @@ jobs:
               },
               {
                   "file": "hacker_cat_sticker.png",
-                  "x": 545, "y": 135,
+                  "x": 545, "y": 150,
                   "width": 85, "height": 85,
                   "group": "developer",
               },
@@ -209,13 +209,13 @@ jobs:
               {
                   "file": "success_cycle.png",
                   "x": 1150, "y": 380,
-                  "width": 120, "height": 95,
+                  "width": 100, "height": 85,
                   "group": "motivation",
               },
               {
                   "file": "what_if_it_all_works_out.png",
-                  "x": 1150, "y": 480,
-                  "width": 120, "height": 100,
+                  "x": 10, "y": 425,
+                  "width": 140, "height": 130,
                   "group": "motivation",
               },
 
@@ -229,8 +229,8 @@ jobs:
               # },
               {
                   "file": "think_outside_box.png",
-                  "x": 430, "y": 135,
-                  "width": 80, "height": 80,
+                  "x": 430, "y": 110,
+                  "width": 100, "height": 100,
                   "group": "motivation",
               },
               {
