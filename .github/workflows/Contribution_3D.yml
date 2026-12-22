@@ -186,7 +186,7 @@ jobs:
               },
               {
                   "file": "great_power_responsibility_spider.png",
-                  "x": 2300, "y": 5,
+                  "x": 230, "y": 5,
                   "width": 170, "height": 205,
                   "group": "mindset",
               },
