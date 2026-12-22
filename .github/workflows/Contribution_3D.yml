@@ -148,7 +148,7 @@ jobs:
               # Group 1: developer / coding — aligned second row.
               {
                   "file": "robot_clean.png",
-                  "x": 60, "y": 600,
+                  "x": 60, "y": 640,
                   "width": 110, "height": 105,
                   "group": "developer",
               },
@@ -174,8 +174,8 @@ jobs:
               # Group 2: mindset / ambition — central empty area.
               {
                   "file": "paper_plane_shadow.png",
-                  "x": 600, "y": 225,
-                  "width": 90, "height": 85,
+                  "x": 10, "y": 265,
+                  "width": 145, "height": 130,
                   "group": "mindset",
               },
               {
@@ -192,7 +192,7 @@ jobs:
               },
               {
                   "file": "if_not_now_when.png",
-                  "x": 5, "y": 85,
+                  "x": 5, "y": 55,
                   "width": 135, "height": 135,
                   "group": "mindset",
               },
