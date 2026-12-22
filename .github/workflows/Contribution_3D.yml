@@ -163,7 +163,7 @@ jobs:
                   "x": 545, "y": 150,
                   "width": 85, "height": 85,
                   "group": "developer",
-              # },
+              },
               {
                   "file": "you_are_the_css_to_my_html_sticker.png",
                   "x": 640, "y": 135,
