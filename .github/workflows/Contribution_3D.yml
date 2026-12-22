@@ -148,13 +148,13 @@ jobs:
               # Group 1: developer / coding — aligned second row.
               {
                   "file": "robot_clean.png",
-                  "x": 315, "y": 135,
-                  "width": 90, "height": 85,
+                  "x": 60, "y": 730,
+                  "width": 110, "height": 105,
                   "group": "developer",
               },
               {
                   "file": "not_a_robot_sticker.png",
-                  "x": 415, "y": 150,
+                  "x": 25, "y": 800,
                   "width": 125, "height": 45,
                   "group": "developer",
               },
@@ -186,14 +186,14 @@ jobs:
               },
               {
                   "file": "great_power_responsibility_spider.png",
-                  "x": 600, "y": 320,
-                  "width": 90, "height": 110,
+                  "x": 170, "y": 5,
+                  "width": 135, "height": 165,
                   "group": "mindset",
               },
               {
                   "file": "if_not_now_when.png",
-                  "x": 700, "y": 335,
-                  "width": 90, "height": 95,
+                  "x": 85, "y": 5,
+                  "width": 135, "height": 135,
                   "group": "mindset",
               },
 
