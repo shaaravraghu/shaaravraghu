@@ -100,8 +100,8 @@ jobs:
               },
               {
                   "file": "Eat_Sleep_Code_Repeat.png",
-                  "x": 550, "y": 700,
-                  "width": 200, "height": 140,
+                  "x": 500, "y": 750,
+                  "width": 200, "height": 90,
                   "group": "developer",
               },
               {
@@ -132,7 +132,7 @@ jobs:
               },
               {
                   "file": "coffee_with_steam.png",
-                  "x": 280, "y": 700,
+                  "x": 300, "y": 750,
                   "width": 90, "height": 110,
                   "group": "developer",
               },
