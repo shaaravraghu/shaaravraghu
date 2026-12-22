@@ -106,7 +106,7 @@ jobs:
               },
               {
                   "file": "Error_404.png",
-                  "x": 405, "y": 755,
+                  "x": 405, "y": 735,
                   "width": 90, "height": 90,
                   "group": "developer",
               },
@@ -208,7 +208,7 @@ jobs:
               },
               {
                   "file": "success_cycle.png",
-                  "x": 1150, "y": 380,
+                  "x": 400, "y": 550,
                   "width": 100, "height": 85,
                   "group": "motivation",
               },
