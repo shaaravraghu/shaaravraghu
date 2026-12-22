@@ -137,7 +137,7 @@ jobs:
                   "group": "developer",
               },
 
-              Existing character sticker — fixed at the upper-right.
+              # Existing character sticker — fixed at the upper-right.
               {
                   "file": "Among_Us.png",
                   "x": 1075, "y": 20,
