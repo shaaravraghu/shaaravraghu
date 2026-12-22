@@ -106,8 +106,8 @@ jobs:
               },
               {
                   "file": "Error_404.png",
-                  "x": 405, "y": 700,
-                  "width": 120, "height": 130,
+                  "x": 405, "y": 725,
+                  "width": 90, "height": 90,
                   "group": "developer",
               },
               {
@@ -120,13 +120,13 @@ jobs:
               # Group 1: developer / coding — top row.
               {
                   "file": "breaking_code_cracked.png",
-                  "x": 410, "y": 5,
+                  "x": 430, "y": 5,
                   "width": 135, "height": 100,
                   "group": "developer",
               },
               {
                   "file": "esc_key_clean.png",
-                  "x": 550, "y": 5,
+                  "x": 570, "y": 5,
                   "width": 95, "height": 95,
                   "group": "developer",
               },
@@ -186,7 +186,7 @@ jobs:
               },
               {
                   "file": "great_power_responsibility_spider.png",
-                  "x": 230, "y": 5,
+                  "x": 250, "y": 5,
                   "width": 170, "height": 205,
                   "group": "mindset",
               },
@@ -229,8 +229,8 @@ jobs:
               # },
               {
                   "file": "think_outside_box.png",
-                  "x": 410, "y": 135,
-                  "width": 90, "height": 95,
+                  "x": 430, "y": 135,
+                  "width": 80, "height": 80,
                   "group": "motivation",
               },
               {
