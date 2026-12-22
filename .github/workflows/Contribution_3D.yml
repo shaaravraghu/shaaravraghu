@@ -3,7 +3,6 @@ name: GitHub-Profile-3D-Contrib
 on:
   schedule:
     - cron: "30 21 * * *"   # runs daily at 03:00 IST
-
   workflow_dispatch:
 
 permissions:
@@ -22,290 +21,175 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: shaaravraghu
 
-      # ---------------------------------------------------------
-      # Remove unwanted generated files and add custom images
-      # ---------------------------------------------------------
-      - name: Remove chart, statistics and add custom images
+      # Preserve the generated contribution SVG. Remove only other generated
+      # output files from this directory; the source sticker assets are in repo root.
+      - name: Embed portrait and all stickers into SVG
         run: |
+          set -euo pipefail
           find profile-3d-contrib -type f ! -name "profile-gitblock.svg" -delete
 
-          echo "Checking custom images..."
-
-          # -------------------------------------------------------
-          # Verify all required images exist
-          # -------------------------------------------------------
-          IMAGES=(
-            "Among_Us.png"
-            "CEO.png"
-            "DP.png"
-            "Dino_Claude_Crab.png"
-            "Eat_Sleep_Code_Repeat.png"
-            "Error_404.png"
-            "Think_OutSide_The_Box.png"
-          )
-
-          for IMAGE in "${IMAGES[@]}"; do
-            if [ ! -f "$IMAGE" ]; then
-              echo "ERROR: $IMAGE not found!"
-              exit 1
-            fi
-
-            echo "Found: $IMAGE"
-            file "$IMAGE"
-          done
-
-          echo ""
-          echo "All images verified successfully."
-
-          # -------------------------------------------------------
-          # Embed all images directly into profile-gitblock.svg
-          # -------------------------------------------------------
           python3 - <<'PY'
           from pathlib import Path
           import base64
+          import mimetypes
           import re
 
-          svg_file = Path(
-              "profile-3d-contrib/profile-gitblock.svg"
-          )
+          svg_file = Path("profile-3d-contrib/profile-gitblock.svg")
+          if not svg_file.is_file():
+              raise FileNotFoundError(f"Could not find {svg_file}")
 
-          if not svg_file.exists():
-              raise FileNotFoundError(
-                  f"Could not find {svg_file}"
-              )
+          svg = svg_file.read_text(encoding="utf-8")
 
-          # -------------------------------------------------------
-          # Read SVG
-          # -------------------------------------------------------
-          svg = svg_file.read_text()
-
-          # -------------------------------------------------------
-          # SVG background
-          # -------------------------------------------------------
-          BACKGROUND = "#f7e700"
-
-          # Add background style to root SVG
+          # Remove the yellow background override from the previous workflow.
+          # The generated SVG's original dark navy background/CSS is retained.
           svg = re.sub(
-              r"<svg([^>]*)>",
-              lambda m: (
-                  "<svg"
-                  + m.group(1)
-                  + f' style="background:{BACKGROUND};"'
-                  + ">"
-              ),
+              r'\sstyle="background\s*:\s*#f7e700\s*;?"',
+              "",
               svg,
-              count=1
+              count=1,
+              flags=re.IGNORECASE,
           )
-
-          # Add explicit background rectangle
-          background = f"""
-          <rect
-            x="0"
-            y="0"
-            width="1280"
-            height="850"
-            fill="{BACKGROUND}"
-          />
-          """
-
           svg = re.sub(
-              r"(<svg[^>]*>)",
-              r"\1" + background,
+              r'<rect(?=[^>]*\bx="0")(?=[^>]*\by="0")'
+              r'(?=[^>]*\bwidth="1280")(?=[^>]*\bheight="850")'
+              r'(?=[^>]*\bfill="#f7e700")[^>]*/>',
+              "",
               svg,
-              count=1
+              count=1,
+              flags=re.IGNORECASE | re.DOTALL,
           )
 
-          print(
-              f"Applied SVG background: {BACKGROUND}"
+          # Remove a previously inserted marked layer, if present.
+          svg = re.sub(
+              r'\s*<!-- CUSTOM STICKERS START -->.*?<!-- CUSTOM STICKERS END -->\s*',
+              "\n",
+              svg,
+              flags=re.DOTALL,
           )
 
-          # -------------------------------------------------------
-          # Image configuration
-          #
-          # x       = horizontal position
-          # y       = vertical position
-          # width   = displayed width
-          # height  = displayed height
-          #
-          # preserveAspectRatio keeps the original image ratio.
-          # -------------------------------------------------------
-          IMAGES = [
-              {
-                  "file": "DP.png",
-                  "x": 0,
-                  "y": 450,
-                  "width": 400,
-                  "height": 400,
-              },
+          # Also remove the seven legacy image elements previously appended
+          # without markers. The profile photo is reinserted at its EXACT same
+          # coordinates below. The generated charts and city SVG paths are never
+          # modified, translated, scaled, or recreated.
+          legacy_bounds = {
+              (0, 450, 400, 400),       # DP.png -- same position and size
+              (1075, 20, 175, 175),     # Among_Us.png
+              (10, -50, 200, 200),      # CEO.png
+              (600, 680, 175, 175),     # Dino_Claude_Crab.png
+              (325, 10, 150, 150),      # Eat_Sleep_Code_Repeat.png
+              (475, 10, 150, 150),      # Error_404.png
+              (625, 10, 150, 150),      # Think_OutSide_The_Box.png
+          }
 
-              {
-                  "file": "Among_Us.png",
-                  "x": 1075,
-                  "y": 20,
-                  "width": 175,
-                  "height": 175,
-              },
+          def remove_legacy_image(match):
+              tag = match.group(0)
+              attrs = {}
+              for key in ("x", "y", "width", "height"):
+                  found = re.search(rf'\b{key}="([^\"]+)"', tag)
+                  if not found:
+                      return tag
+                  try:
+                      attrs[key] = round(float(found.group(1)))
+                  except ValueError:
+                      return tag
+              bounds = (attrs["x"], attrs["y"], attrs["width"], attrs["height"])
+              return "" if bounds in legacy_bounds else tag
 
-              {
-                  "file": "CEO.png",
-                  "x": 10,
-                  "y": -50,
-                  "width": 200,
-                  "height": 200,
-              },
+          svg = re.sub(r'<image\b[^>]*/>', remove_legacy_image, svg, flags=re.DOTALL)
 
-              {
-                  "file": "Dino_Claude_Crab.png",
-                  "x": 600,
-                  "y": 680,
-                  "width": 175,
-                  "height": 175,
-              },
+          # Keep the portrait exactly where it is now. Do not change these values.
+          PORTRAIT = {
+              "file": "DP.png",
+              "x": 0,
+              "y": 450,
+              "width": 400,
+              "height": 400,
+          }
 
-              # {
-              #     "file": "Dino.png",
-              #     "x": 410,
-              #     "y": 660,
-              #     "width": 175,
-              #     "height": 175,
-              # },
+          # Original six sticker positions are unchanged. The additional stickers
+          # are placed in the left/lower open areas; none overlaps the DP bounds
+          # or the radar chart area. These stickers may cover some city buildings,
+          # but the city/chart SVG geometry itself remains unchanged.
+          STICKERS = [
+              # Existing stickers -- coordinates preserved
+              {"file": "Among_Us.png", "x": 1075, "y": 20, "width": 175, "height": 175},
+              {"file": "CEO.png", "x": 10, "y": -50, "width": 200, "height": 200},
+              {"file": "Dino_Claude_Crab.png", "x": 600, "y": 680, "width": 175, "height": 175},
+              {"file": "Eat_Sleep_Code_Repeat.png", "x": 325, "y": 10, "width": 150, "height": 150},
+              {"file": "Error_404.png", "x": 475, "y": 10, "width": 150, "height": 150},
+              {"file": "Think_OutSide_The_Box.png", "x": 625, "y": 10, "width": 150, "height": 150},
 
-              {
-                  "file": "Eat_Sleep_Code_Repeat.png",
-                  "x": 325,
-                  "y": 10,
-                  "width": 150,
-                  "height": 150,
-              },
-
-              {
-                  "file": "Error_404.png",
-                  "x": 475,
-                  "y": 10,
-                  "width": 150,
-                  "height": 150,
-              },
-
-              {
-                  "file": "Think_OutSide_The_Box.png",
-                  "x": 625,
-                  "y": 10,
-                  "width": 150,
-                  "height": 150,
-              },
+              # Additional stickers -- grouped along the far-left and lower-right
+              # margins so the central skyline remains as visible as possible.
+              {"file": "esc_key_clean.png", "x": 5, "y": 165, "width": 90, "height": 75},
+              {"file": "breaking_code_cracked.png", "x": 100, "y": 165, "width": 115, "height": 80},
+              {"file": "coffee_with_steam.png", "x": 220, "y": 165, "width": 70, "height": 110},
+              {"file": "robot_clean.png", "x": 300, "y": 165, "width": 85, "height": 110},
+              {"file": "not_a_robot_sticker.png", "x": 5, "y": 265, "width": 130, "height": 45},
+              {"file": "hacker_cat_sticker.png", "x": 140, "y": 260, "width": 85, "height": 115},
+              {"file": "paper_plane_shadow.png", "x": 230, "y": 275, "width": 85, "height": 80},
+              {"file": "Master Yourself Chess Sticker.png", "x": 320, "y": 280, "width": 80, "height": 100},
+              {"file": "Dream It, Do It Cat Sticker.png", "x": 5, "y": 345, "width": 90, "height": 100},
+              {"file": "great_power_responsibility_spider.png", "x": 100, "y": 350, "width": 85, "height": 90},
+              {"file": "if_not_now_when.png", "x": 190, "y": 350, "width": 85, "height": 90},
+              {"file": "if_you_try_flowchart.png", "x": 280, "y": 350, "width": 90, "height": 90},
+              {"file": "success_cycle.png", "x": 800, "y": 520, "width": 95, "height": 95},
+              {"file": "think_outside_box.png", "x": 900, "y": 520, "width": 95, "height": 100},
+              {"file": "what_if_it_all_works_out.png", "x": 1000, "y": 520, "width": 110, "height": 125},
+              {"file": "you_are_the_css_to_my_html_sticker.png", "x": 1115, "y": 520, "width": 130, "height": 100},
+              {"file": "a_clean_sticker_style_vector_illustration_of_the_s.png", "x": 820, "y": 635, "width": 170, "height": 210},
           ]
 
-          # -------------------------------------------------------
-          # Generate <image> elements
-          # -------------------------------------------------------
-          embedded_images = []
+          # Embed the portrait plus every sticker as PNG/JPEG data URLs.
+          # preserveAspectRatio keeps each asset's original proportions.
+          all_images = [PORTRAIT] + STICKERS
+          embedded = []
 
-          for item in IMAGES:
+          for item in all_images:
               image_file = Path(item["file"])
-
-              if not image_file.exists():
+              if not image_file.is_file():
                   raise FileNotFoundError(
-                      f"Image not found: {image_file}"
+                      f"Missing image asset in repository root: {image_file}"
                   )
 
-              # ---------------------------------------------------
-              # Determine MIME type
-              # ---------------------------------------------------
-              extension = image_file.suffix.lower()
+              mime_type, _ = mimetypes.guess_type(image_file.name)
+              if mime_type not in ("image/png", "image/jpeg", "image/webp"):
+                  raise ValueError(f"Unsupported image format for {image_file}: {mime_type}")
 
-              MIME_TYPES = {
-                  ".png": "image/png",
-                  ".jpg": "image/jpeg",
-                  ".png": "image/jpeg",
-              }
-
-              if extension not in MIME_TYPES:
-                  raise ValueError(
-                      f"Unsupported image format: {extension}"
-                  )
-
-              mime_type = MIME_TYPES[extension]
-
-              # ---------------------------------------------------
-              # Read ORIGINAL image bytes
-              # ---------------------------------------------------
-              image_data = image_file.read_bytes()
-
-              # ---------------------------------------------------
-              # Convert directly to Base64
-              #
-              # No vectorization.
-              # No resizing.
-              # No image conversion.
-              # ---------------------------------------------------
-              image_base64 = base64.b64encode(
-                  image_data
-              ).decode("ascii")
-
-              # ---------------------------------------------------
-              # Create SVG raster image
-              # ---------------------------------------------------
-              image_element = f"""
-              <image
-                x="{item['x']}"
-                y="{item['y']}"
-                width="{item['width']}"
-                height="{item['height']}"
-                preserveAspectRatio="xMidYMid meet"
-                href="data:{mime_type};base64,{image_base64}"
-              />
-              """
-
-              embedded_images.append(image_element)
-
+              encoded = base64.b64encode(image_file.read_bytes()).decode("ascii")
+              embedded.append(
+                  f'<image x="{item["x"]}" y="{item["y"]}" '
+                  f'width="{item["width"]}" height="{item["height"]}" '
+                  f'preserveAspectRatio="xMidYMid meet" '
+                  f'href="data:{mime_type};base64,{encoded}" />'
+              )
               print(
-                  f"Embedded {item['file']} "
-                  f"at ({item['x']}, {item['y']}) "
-                  f"{item['width']}x{item['height']}"
+                  f'Embedded {image_file.name} at '
+                  f'({item["x"]}, {item["y"]}) '
+                  f'{item["width"]}x{item["height"]}'
               )
 
-          # -------------------------------------------------------
-          # Put all images on top of the SVG
-          # -------------------------------------------------------
           if "</svg>" not in svg:
-              raise RuntimeError(
-                  "profile-gitblock.svg has no closing </svg>."
-              )
+              raise RuntimeError("profile-gitblock.svg has no closing </svg> tag")
 
-          image_layer = "\n".join(embedded_images)
-
-          svg = svg.replace(
-              "</svg>",
-              image_layer + "\n</svg>",
-              1
+          sticker_layer = (
+              "\n<!-- CUSTOM STICKERS START -->\n"
+              + "\n".join(embedded)
+              + "\n<!-- CUSTOM STICKERS END -->\n"
           )
+          svg = svg.replace("</svg>", sticker_layer + "</svg>", 1)
+          svg_file.write_text(svg, encoding="utf-8")
 
-          # -------------------------------------------------------
-          # Write final SVG
-          # -------------------------------------------------------
-          svg_file.write_text(svg)
-
-          print("")
-          print(
-              "Successfully embedded all custom images into:"
-          )
-          print(svg_file)
+          print(f"Embedded portrait plus {len(STICKERS)} stickers successfully.")
+          print("The SVG viewBox, contribution city, charts, and portrait coordinates were not changed.")
           PY
 
-          echo ""
-          echo "Final SVG generated successfully."
-
-      # ---------------------------------------------------------
-      # Commit and push
-      # ---------------------------------------------------------
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-
           git add -A .
-
-          if git commit -m "update: 3D contribution graph"; then
+          if git commit -m "update: 3D contribution graph and all stickers"; then
             git push
           else
             echo "no changes"
