@@ -100,8 +100,8 @@ jobs:
               },
               {
                   "file": "Eat_Sleep_Code_Repeat.png",
-                  "x": 160, "y": 5,
-                  "width": 120, "height": 80,
+                  "x": 550, "y": 700,
+                  "width": 220, "height": 160,
                   "group": "developer",
               },
               {
@@ -132,7 +132,7 @@ jobs:
               },
               {
                   "file": "coffee_with_steam.png",
-                  "x": 380, "y": 700,
+                  "x": 280, "y": 700,
                   "width": 90, "height": 110,
                   "group": "developer",
               },
@@ -229,7 +229,7 @@ jobs:
               },
               {
                   "file": "think_outside_box.png",
-                  "x": 410, "y": 55,
+                  "x": 410, "y": 135,
                   "width": 90, "height": 95,
                   "group": "motivation",
               },
