@@ -132,7 +132,7 @@ jobs:
               },
               {
                   "file": "coffee_with_steam.png",
-                  "x": 380, "y": 750,
+                  "x": 380, "y": 700,
                   "width": 90, "height": 110,
                   "group": "developer",
               },
