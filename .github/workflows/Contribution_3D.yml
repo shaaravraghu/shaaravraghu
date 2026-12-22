@@ -186,7 +186,7 @@ jobs:
               },
               {
                   "file": "great_power_responsibility_spider.png",
-                  "x": 250, "y": 5,
+                  "x": 260, "y": 5,
                   "width": 170, "height": 205,
                   "group": "mindset",
               },
@@ -214,7 +214,7 @@ jobs:
               },
               {
                   "file": "what_if_it_all_works_out.png",
-                  "x": 10, "y": 425,
+                  "x": 5, "y": 425,
                   "width": 140, "height": 130,
                   "group": "motivation",
               },
@@ -235,13 +235,13 @@ jobs:
               },
               {
                   "file": "Dream It, Do It Cat Sticker.png",
-                  "x": 150, "y": 40,
-                  "width": 130, "height": 130,
+                  "x": 140, "y": 40,
+                  "width": 110, "height": 110,
                   "group": "motivation",
               },
               {
                   "file": "a_clean_sticker_style_vector_illustration_of_the_s.png",
-                  "x": 500, "y": 755,
+                  "x": 500, "y": 735,
                   "width": 90, "height": 90,
                   "group": "motivation",
               },
