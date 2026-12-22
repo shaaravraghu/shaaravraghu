@@ -106,13 +106,13 @@ jobs:
               },
               {
                   "file": "Error_404.png",
-                  "x": 405, "y": 735,
+                  "x": 405, "y": 745,
                   "width": 90, "height": 90,
                   "group": "developer",
               },
               {
                   "file": "Dino_Claude_Crab.png",
-                  "x": 600, "y": 675,
+                  "x": 700, "y": 650,
                   "width": 175, "height": 175,
                   "group": "characters",
               },
@@ -132,8 +132,8 @@ jobs:
               },
               {
                   "file": "coffee_with_steam.png",
-                  "x": 300, "y": 750,
-                  "width": 90, "height": 90,
+                  "x": 300, "y": 720,
+                  "width": 115, "height": 115,
                   "group": "developer",
               },
 
@@ -202,14 +202,14 @@ jobs:
               # the lower-right skyline. The chart labels remain visible.
               {
                   "file": "if_you_try_flowchart.png",
-                  "x": 1150, "y": 280,
-                  "width": 120, "height": 95,
+                  "x": 520, "y": 625,
+                  "width": 150, "height": 130,
                   "group": "motivation",
               },
               {
                   "file": "success_cycle.png",
-                  "x": 400, "y": 550,
-                  "width": 100, "height": 85,
+                  "x": 380, "y": 625,
+                  "width": 140, "height": 125,
                   "group": "motivation",
               },
               {
@@ -241,8 +241,8 @@ jobs:
               },
               {
                   "file": "a_clean_sticker_style_vector_illustration_of_the_s.png",
-                  "x": 500, "y": 735,
-                  "width": 90, "height": 90,
+                  "x": 1150, "y": 700,
+                  "width": 90, "height": 125,
                   "group": "motivation",
               },
           ]
