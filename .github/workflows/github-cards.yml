@@ -3,10 +3,14 @@ name: Update GitHub Cards
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "40 21 * * *" # 03:10 IST every day
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-automation-pipeline
+  cancel-in-progress: false
 
 jobs:
   generate:
