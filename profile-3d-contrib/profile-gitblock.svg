@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850"><style>* { font-family: "Ubuntu", "Helvetica", "Arial", sans-serif; }
-.fill-bg { fill: #071525 !important; }
-.stroke-bg { stroke: #071525 !important; }
-svg { background-color: #071525 !important; }
+.fill-bg { fill: #020f1f !important; }
+.stroke-bg { stroke: #020f1f !important; }
+svg { background-color: #020f1f !important; }
 .fill-strong { fill: #111133; }
 .fill-weak { fill: gray; }
 .stroke-weak { stroke: gray; }
