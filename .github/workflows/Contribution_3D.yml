@@ -249,7 +249,7 @@ jobs:
           #         "width": 80, "height": 125,
           #         "group": "motivation",
           #     },
-          # ]
+          ]
 
           # Validate every asset and every placement before altering the SVG.
           for item in IMAGES:
