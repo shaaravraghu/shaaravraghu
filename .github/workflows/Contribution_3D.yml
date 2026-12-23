@@ -86,14 +86,14 @@ jobs:
           # Group 4: related cat / Think Outside stickers in the lower-left
           #          gap beside the existing Dino + Claude Crab sticker.
           # -------------------------------------------------------
-          # IMAGES = [
-          #     # Profile portrait — locked at its existing coordinates.
-          #     {
-          #         "file": "DP.png",
-          #         "x": 0, "y": 450,
-          #         "width": 400, "height": 400,
-          #         "group": "portrait",
-          #     },
+          IMAGES = [
+              # Profile portrait — locked at its existing coordinates.
+              {
+                  "file": "DP.png",
+                  "x": 0, "y": 450,
+                  "width": 400, "height": 400,
+                  "group": "portrait",
+              },
 
           #     # Existing stickers: upper-left developer cluster.
           #     {
