@@ -86,170 +86,170 @@ jobs:
           # Group 4: related cat / Think Outside stickers in the lower-left
           #          gap beside the existing Dino + Claude Crab sticker.
           # -------------------------------------------------------
-          IMAGES = [
-              # Profile portrait — locked at its existing coordinates.
-              {
-                  "file": "DP.png",
-                  "x": 0, "y": 450,
-                  "width": 400, "height": 400,
-                  "group": "portrait",
-              },
+          # IMAGES = [
+          #     # Profile portrait — locked at its existing coordinates.
+          #     {
+          #         "file": "DP.png",
+          #         "x": 0, "y": 450,
+          #         "width": 400, "height": 400,
+          #         "group": "portrait",
+          #     },
 
-              # Existing stickers: upper-left developer cluster.
-              {
-                  "file": "CEO.png",
-                  "x": 5, "y": 5,
-                  "width": 150, "height": 65,
-                  "group": "developer",
-              },
-              {
-                  "file": "Eat_Sleep_Code_Repeat.png",
-                  "x": 500, "y": 750,
-                  "width": 200, "height": 90,
-                  "group": "developer",
-              },
-              {
-                  "file": "Error_404.png",
-                  "x": 405, "y": 745,
-                  "width": 90, "height": 90,
-                  "group": "developer",
-              },
-              {
-                  "file": "Dino_Claude_Crab.png",
-                  "x": 700, "y": 670,
-                  "width": 175, "height": 175,
-                  "group": "characters",
-              },
+          #     # Existing stickers: upper-left developer cluster.
+          #     {
+          #         "file": "CEO.png",
+          #         "x": 5, "y": 5,
+          #         "width": 150, "height": 65,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "Eat_Sleep_Code_Repeat.png",
+          #         "x": 500, "y": 750,
+          #         "width": 200, "height": 90,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "Error_404.png",
+          #         "x": 405, "y": 745,
+          #         "width": 90, "height": 90,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "Dino_Claude_Crab.png",
+          #         "x": 700, "y": 670,
+          #         "width": 175, "height": 175,
+          #         "group": "characters",
+          #     },
 
-              # Group 1: developer / coding — top row.
-              {
-                  "file": "breaking_code_cracked.png",
-                  "x": 430, "y": 5,
-                  "width": 135, "height": 100,
-                  "group": "developer",
-              },
-              {
-                  "file": "esc_key_clean.png",
-                  "x": 570, "y": 5,
-                  "width": 95, "height": 95,
-                  "group": "developer",
-              },
-              {
-                  "file": "coffee_with_steam.png",
-                  "x": 300, "y": 720,
-                  "width": 115, "height": 115,
-                  "group": "developer",
-              },
+          #     # Group 1: developer / coding — top row.
+          #     {
+          #         "file": "breaking_code_cracked.png",
+          #         "x": 430, "y": 5,
+          #         "width": 135, "height": 100,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "esc_key_clean.png",
+          #         "x": 570, "y": 5,
+          #         "width": 95, "height": 95,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "coffee_with_steam.png",
+          #         "x": 300, "y": 720,
+          #         "width": 115, "height": 115,
+          #         "group": "developer",
+          #     },
 
-              # Existing character sticker — fixed at the upper-right.
-              {
-                  "file": "Among_Us.png",
-                  "x": 1025, "y": 20,
-                  "width": 75, "height": 75,
-                  "group": "characters",
-              },
+          #     # Existing character sticker — fixed at the upper-right.
+          #     {
+          #         "file": "Among_Us.png",
+          #         "x": 1025, "y": 20,
+          #         "width": 75, "height": 75,
+          #         "group": "characters",
+          #     },
 
-              # Group 1: developer / coding — aligned second row.
-              {
-                  "file": "robot_clean.png",
-                  "x": 60, "y": 640,
-                  "width": 110, "height": 105,
-                  "group": "developer",
-              },
-              {
-                  "file": "not_a_robot_sticker.png",
-                  "x": 25, "y": 800,
-                  "width": 125, "height": 45,
-                  "group": "developer",
-              },
-              {
-                  "file": "hacker_cat_sticker.png",
-                  "x": 665, "y": 5,
-                  "width": 85, "height": 85,
-                  "group": "developer",
-              },
-              {
-                  "file": "you_are_the_css_to_my_html_sticker.png",
-                  "x": 925, "y": 25,
-                  "width": 115, "height": 65,
-                  "group": "developer",
-              },
+          #     # Group 1: developer / coding — aligned second row.
+          #     {
+          #         "file": "robot_clean.png",
+          #         "x": 60, "y": 640,
+          #         "width": 110, "height": 105,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "not_a_robot_sticker.png",
+          #         "x": 25, "y": 800,
+          #         "width": 125, "height": 45,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "hacker_cat_sticker.png",
+          #         "x": 665, "y": 5,
+          #         "width": 85, "height": 85,
+          #         "group": "developer",
+          #     },
+          #     {
+          #         "file": "you_are_the_css_to_my_html_sticker.png",
+          #         "x": 925, "y": 25,
+          #         "width": 115, "height": 65,
+          #         "group": "developer",
+          #     },
 
-              # Group 2: mindset / ambition — central empty area.
-              {
-                  "file": "paper_plane_shadow.png",
-                  "x": 3, "y": 285,
-                  "width": 145, "height": 130,
-                  "group": "mindset",
-              },
-              {
-                  "file": "Master Yourself Chess Sticker.png",
-                  "x": 1100, "y": 275,
-                  "width": 150, "height": 170,
-                  "group": "mindset",
-              },
-              {
-                  "file": "great_power_responsibility_spider.png",
-                  "x": 260, "y": 5,
-                  "width": 170, "height": 205,
-                  "group": "mindset",
-              },
-              {
-                  "file": "if_not_now_when.png",
-                  "x": 5, "y": 40,
-                  "width": 135, "height": 135,
-                  "group": "mindset",
-              },
+          #     # Group 2: mindset / ambition — central empty area.
+          #     {
+          #         "file": "paper_plane_shadow.png",
+          #         "x": 3, "y": 285,
+          #         "width": 145, "height": 130,
+          #         "group": "mindset",
+          #     },
+          #     {
+          #         "file": "Master Yourself Chess Sticker.png",
+          #         "x": 1100, "y": 275,
+          #         "width": 150, "height": 170,
+          #         "group": "mindset",
+          #     },
+          #     {
+          #         "file": "great_power_responsibility_spider.png",
+          #         "x": 260, "y": 5,
+          #         "width": 170, "height": 205,
+          #         "group": "mindset",
+          #     },
+          #     {
+          #         "file": "if_not_now_when.png",
+          #         "x": 5, "y": 40,
+          #         "width": 135, "height": 135,
+          #         "group": "mindset",
+          #     },
 
-              # Group 3: motivation — vertical stack in the right-side gap.
-              # This area sits to the right of the radar chart and above
-              # the lower-right skyline. The chart labels remain visible.
-              {
-                  "file": "if_you_try_flowchart.png",
-                  "x": 520, "y": 625,
-                  "width": 150, "height": 130,
-                  "group": "motivation",
-              },
-              {
-                  "file": "success_cycle.png",
-                  "x": 380, "y": 600,
-                  "width": 140, "height": 125,
-                  "group": "motivation",
-              },
-              {
-                  "file": "what_if_it_all_works_out.png",
-                  "x": 5, "y": 425,
-                  "width": 140, "height": 130,
-                  "group": "motivation",
-              },
+          #     # Group 3: motivation — vertical stack in the right-side gap.
+          #     # This area sits to the right of the radar chart and above
+          #     # the lower-right skyline. The chart labels remain visible.
+          #     {
+          #         "file": "if_you_try_flowchart.png",
+          #         "x": 520, "y": 625,
+          #         "width": 150, "height": 130,
+          #         "group": "motivation",
+          #     },
+          #     {
+          #         "file": "success_cycle.png",
+          #         "x": 380, "y": 600,
+          #         "width": 140, "height": 125,
+          #         "group": "motivation",
+          #     },
+          #     {
+          #         "file": "what_if_it_all_works_out.png",
+          #         "x": 5, "y": 425,
+          #         "width": 140, "height": 130,
+          #         "group": "motivation",
+          #     },
 
-              # Group 4: related Think Outside designs and motivational art
-              # in the dark lower-left gap, immediately right of the portrait.
-              # {
-              #     "file": "Think_OutSide_The_Box.png",
-              #     "x": 405, "y": 650,
-              #     "width": 90, "height": 95,
-              #     "group": "motivation",
-              # },
-              {
-                  "file": "think_outside_box.png",
-                  "x": 430, "y": 110,
-                  "width": 100, "height": 100,
-                  "group": "motivation",
-              },
-              {
-                  "file": "Dream It, Do It Cat Sticker.png",
-                  "x": 140, "y": 40,
-                  "width": 110, "height": 110,
-                  "group": "motivation",
-              },
-              {
-                  "file": "a_clean_sticker_style_vector_illustration_of_the_s.png",
-                  "x": 1190, "y": 720,
-                  "width": 80, "height": 125,
-                  "group": "motivation",
-              },
-          ]
+          #     # Group 4: related Think Outside designs and motivational art
+          #     # in the dark lower-left gap, immediately right of the portrait.
+          #     # {
+          #     #     "file": "Think_OutSide_The_Box.png",
+          #     #     "x": 405, "y": 650,
+          #     #     "width": 90, "height": 95,
+          #     #     "group": "motivation",
+          #     # },
+          #     {
+          #         "file": "think_outside_box.png",
+          #         "x": 430, "y": 110,
+          #         "width": 100, "height": 100,
+          #         "group": "motivation",
+          #     },
+          #     {
+          #         "file": "Dream It, Do It Cat Sticker.png",
+          #         "x": 140, "y": 40,
+          #         "width": 110, "height": 110,
+          #         "group": "motivation",
+          #     },
+          #     {
+          #         "file": "a_clean_sticker_style_vector_illustration_of_the_s.png",
+          #         "x": 1190, "y": 720,
+          #         "width": 80, "height": 125,
+          #         "group": "motivation",
+          #     },
+          # ]
 
           # Validate every asset and every placement before altering the SVG.
           for item in IMAGES:
