@@ -229,11 +229,13 @@ jobs:
       - name: Download GitHub Insights
         run: |
           curl -L \
-            "https://git-hub-insights-two.vercel.app/api/insight?username=shaaravraghu&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true&hide_langs=HTML%2CCSS%2CMakefile" \
+            https://git-hub-insights-two.vercel.app/api/insight?username=shaaravraghu&theme=ocean&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true&hide_langs=HTML%2CCSS%2CMakefile%2CTeX%2CJavascript%2CGnuplot%2CPowerShell%2CCython%2CGo%20Template" \
             -o insights.svg
 
           echo "Downloaded insights.svg"
           ls -lh insights.svg
+
+          
 
       # ============================================================
       # 6. COMPOSITE EVERYTHING
